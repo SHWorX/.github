@@ -13,7 +13,7 @@ Our goal is to create software that makes development more efficient, simplifies
 Our development work covers several areas:
 
 - **Frameworks & Libraries** – Reusable components and foundations for modern software development.
-- **Developer Tools** – Utilities and tools designed to improve development workflows.
+- **Developer/Helper Tools** – Utilities and tools designed to improve development workflows or just make things a little bit easier.
 - **Web Technologies** – Backend and frontend solutions built with modern technologies.
 - **Open Source** – Public projects, shared knowledge, and contributions to the developer community.
 
@@ -31,6 +31,7 @@ Our projects primarily focus on modern web development technologies, including:
 
 - PHP
 - JavaScript & TypeScript
+- Python
 - HTML & CSS
 - SQL databases
 - Docker and Linux-based environments
