@@ -1,4 +1,5 @@
-# SHWorX
+![SHWorX Logo](https://raw.githubusercontent.com/SHWorX/.github/main/profile/logo-shworx-793x110.png)
+---
 
 ### Software Engineering · Frameworks · Developer Tools
 
